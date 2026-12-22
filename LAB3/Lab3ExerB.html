@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ticket Booking</title>
+</head>
+<body>
+
+    <!-- ERROR IDENTIFICATION AND CORRECTION
+    Error 1 (Line 1): Missing html in DOCTYPE declaration.
+    Error 2 (Line 9): Incorrect nesting of h1 and span.
+    Error 3 (Line 11): Used span instead of div for content.
+    Error 4 (Line 13): Missing semicolon in &amp; entity.
+    Error 5 (Line 14): Calculation joins values as text instead of adding numbers.
+    Error 6 (Line 18): Incorrect input type "emial"; should be "email".
+    Error 7 (Line 18): Email input is missing required.
+    Error 8 (Line 22): Datalist list attribute does not match its id.
+    Error 9 (Line 23): Incorrect datalist id; should be movies.
+    Error 10 (Line 32): Range minimum and maximum are reversed.
+    Error 11 (Line 33): Incorrect output for attribute; should be adult child.
+    Error 12 (Line 38): Incorrect uppercase &Copy; should be &copy;.
+    Error 13 (Line 41): Duplicate closing body and html tags.
+    -->
+
+    <!-- HEADER SECTION -->
+    <div id="header">
+        <h1>Campus Cinema</h1>
+            <p> Welcome to our online ticket booking page!</p>
+    </div>
+
+    <!-- CONTENT SECTION -->
+    <div id="content">
+
+        <h2>Book Your Ticket</h2>
+
+        <p>
+            Promotion: tickets &lt; RM10 for students
+            &amp; staff!
+        </p>
+
+        <!-- BOOKING FORM -->
+        <form action="#" method="post"
+        oninput="
+        total.value = Number(adult.value) + Number(child.value);
+        price.value = (Number(adult.value) * 12) + (Number(child.value) * 8);
+        ">
+
+            <!-- CUSTOMER NAME -->
+            <label for="name">Customer Name:</label>
+            <input type="text" id="name" name="name"
+            placeholder="Enter your name" required autofocus>
+            <br><br>
+
+            <!-- EMAIL -->
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <!-- PHONE NUMBER -->
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"
+            placeholder="Enter your phone number" required>
+            <br><br>
+
+            <!-- SHOW DATE -->
+            <label for="date">Show Date:</label>
+            <input type="date" id="date" name="date">
+            <br><br>
+
+            <!-- SHOW TIME -->
+            <label for="time">Show Time:</label>
+            <input type="time" id="time" name="time">
+            <br><br>
+
+            <!-- MOVIE SELECTION -->
+            <label for="movie">Choose Movie:</label>
+            <input type="text" id="movie" name="movie"
+            list="movies">
+
+            <datalist id="movies">
+                <option value="Space Rangers"></option>
+                <option value="Kampung Comedy"></option>
+                <option value="Action Hero"></option>
+            </datalist>
+            <br><br>
+
+            <!-- ADULT TICKETS -->
+            <label for="adult">Adult Tickets (RM12):</label>
+            <input type="number" id="adult" name="adult"
+            value="0" min="0">
+            <br><br>
+
+            <!-- CHILD TICKETS -->
+            <label for="child">Child Tickets (RM8):</label>
+            <input type="number" id="child" name="child"
+            value="0" min="0">
+            <br><br>
+
+            <!-- SERVICE RATING -->
+            <label for="rating">Rate Our Service (1-5):</label>
+            <input type="range" id="rating" name="rating"
+            min="1" max="5" step="1">
+            <br><br>
+
+            <!-- TOTAL TICKET CALCULATOR -->
+            <h3>Booking Summary</h3>
+
+            Total Tickets:
+            <output name="total" for="adult child">0</output>
+            <br><br>
+
+            <!-- TOTAL PRICE CALCULATOR -->
+            Total Price: RM
+            <output name="price" for="adult child">0</output>
+            <br><br>
+
+            <!-- SUBMIT BUTTON -->
+            <input type="submit" value="Book Now">
+
+        </form>
+    </div>
+
+    <!-- SIDEBAR SECTION -->
+    <div id="sidebar">
+
+        <h2>Now Showing</h2>
+
+        <ul>
+            <li>
+                <strong>Space Rangers</strong>
+                <span>(PG-13)</span>
+                <a href="https://www.youtube.com/" target="_blank">
+                    Watch Trailer
+                </a>
+            </li>
+
+            <li>
+                <strong>Kampung Comedy</strong>
+                <span>(U)</span>
+                <a href="https://www.youtube.com/" target="_blank">
+                    Watch Trailer
+                </a>
+            </li>
+
+            <li>
+                <strong>Action Hero</strong>
+                <span>(PG-13)</span>
+                <a href="https://www.youtube.com/" target="_blank">
+                    Watch Trailer
+                </a>
+            </li>
+        </ul>
+
+    </div>
+
+    <!-- FOOTER SECTION -->
+    <div id="footer">
+
+        <p>
+            e-Ticket&reg; &ndash; Campus Cinema
+            &lt; RM10 every Wednesday
+        </p>
+
+        <p>
+            &copy; 2026 Campus Cinema
+        </p>
+
+    </div>
+
+</body>
+</html>
