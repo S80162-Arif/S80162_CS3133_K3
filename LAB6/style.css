@@ -1,0 +1,144 @@
+/* Global page styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+/* Header styling */
+header {
+  background-color: #145374;
+  color: white;
+  padding: 20px 24px;
+  max-width: 960px;
+  margin: 20px auto 12px auto;
+  border-radius: 6px;
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+}
+
+header p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Card containers */
+.card {
+  background-color: white;
+  max-width: 960px;
+  margin: 12px auto;
+  padding: 18px 24px;
+  border-radius: 6px;
+  border: 1px solid #e0e6ed;
+}
+
+/* Inputs and buttons */
+input[type="text"] {
+  padding: 8px 10px;
+  font-size: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+button {
+  background-color: #2b7bba;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  font-size: 0.95rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+button:hover {
+  background-color: #1c588a;
+}
+
+/* Arena and images */
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.player-box img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: #fafafa;
+}
+
+.vs {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #666;
+}
+
+/* Scoreboard and result text */
+#result {
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+.scoreboard {
+  margin: 0;
+  font-weight: bold;
+}
+
+#summary {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #145374;
+}
+
+/* History table styling */
+#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+#history th,
+#history td {
+  border: 1px solid #d0d7de;
+  padding: 10px;
+  text-align: center;
+}
+
+#history th {
+  background-color: #145374;
+  color: white;
+}
+
+#history tr:nth-child(even) {
+  background-color: #f6f8fa;
+}
+
+.actions {
+  margin-top: 8px;
+}
+
+/* Footer styling */
+footer {
+  max-width: 960px;
+  margin: 20px auto;
+  text-align: center;
+  color: #555;
+  font-size: 0.9rem;
+}

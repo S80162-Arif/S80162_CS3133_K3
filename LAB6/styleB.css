@@ -1,0 +1,121 @@
+/* Page layout */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 36px;
+  font-family: Arial, sans-serif;
+  background-color: #f7f8f9;
+  color: #222;
+}
+
+.container {
+  max-width: 740px;
+}
+
+h2 {
+  margin: 0 0 24px 0;
+  font-size: 1.85rem;
+  color: #1f2937;
+}
+
+/* Soft bordered form card */
+.form-box {
+  background-color: #f2f3f4;
+  border: 1px solid #b8bec4;
+  border-radius: 6px;
+  padding: 24px 28px;
+  width: 100%;
+  max-width: 610px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+label {
+  width: 120px;
+  font-size: 1.05rem;
+  color: #222;
+}
+
+input[type="text"] {
+  width: 240px;
+  padding: 9px 12px;
+  font-size: 1rem;
+  border: 1px solid #9aa2aa;
+  border-radius: 4px;
+  background-color: #ffffff;
+}
+
+/* Action buttons inside form */
+.btn-group {
+  display: flex;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+button {
+  background-color: #059862;
+  color: #ffffff;
+  border: none;
+  padding: 11px 22px;
+  font-size: 0.98rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #047a4e;
+}
+
+/* Show Grade Table button below card */
+.table-btn {
+  margin-top: 22px;
+}
+
+/* Result & timestamp */
+#result {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 18px 0 6px 0;
+}
+
+#checkedTime {
+  font-size: 0.92rem;
+  margin: 0 0 8px 0;
+}
+
+/* Grade table styling */
+#tableContainer table {
+  width: 100%;
+  max-width: 380px;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background-color: #ffffff;
+}
+
+#tableContainer th,
+#tableContainer td {
+  border: 1px solid #cbd5e1;
+  padding: 9px 12px;
+  text-align: center;
+}
+
+#tableContainer th {
+  background-color: #059862;
+  color: #ffffff;
+}
+
+#tableContainer tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+#tableContainer tr:hover {
+  background-color: #e6f4ee;
+}

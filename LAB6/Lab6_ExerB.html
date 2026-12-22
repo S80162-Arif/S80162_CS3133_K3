@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade Calculator</title>
+  <!-- External CSS for styling the page, form box, buttons, and grade table -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Student Grade Calculator</h2>
+
+    <!-- Form card matching reference layout -->
+    <form name="gradeForm" class="form-box" onsubmit="return checkMark(event)">
+      <div class="form-row">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+      </div>
+
+      <div class="form-row">
+        <label for="mark">Mark (0-100):</label>
+        <input type="text" id="mark" name="mark">
+      </div>
+
+      <div class="btn-group">
+        <button type="submit">Check Grade</button>
+        <button type="button" onclick="randomMark()">Random Mark</button>
+      </div>
+    </form>
+
+    <p id="result"></p>
+    <p id="checkedTime"></p>
+
+    <button type="button" class="table-btn" onclick="showTable()">Show Grade Table</button>
+    <div id="tableContainer"></div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="grade.js"></script>
+</body>
+</html>
