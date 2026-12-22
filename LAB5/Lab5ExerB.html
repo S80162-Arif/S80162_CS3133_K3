@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Bookstore</title>
+
+  <!-- Two Google Fonts: Merriweather for headings & Roboto for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Fixed: rel="stylesheet" (was "stylesheets") -->
+  <link rel="stylesheet" href="shop.css">
+
+  <!-- Fixed: moved <style> inside <head> -->
+  <style>
+    h1 {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    Error List (Part 1 - Finding and Fixing Errors):
+    Error 1 (shop.html, Line 5): Google Fonts URL used css?family=Roboto:wght@400;700 instead of css2?family=Roboto:wght@400;700&display=swap.
+    Error 2 (shop.html, Line 6): rel="stylesheets" is misspelled; should be rel="stylesheet".
+    Error 3 (shop.html, Line 10): <style> tag was placed inside <body>; should be inside <head>.
+    Error 4 (shop.html, Line 18): Inline CSS used style="color=#1B4F72;" with "=" instead of ":"; should be style="color: #1B4F72;".
+    Error 5 (shop.html, Line 20): Table id="product" does not match CSS selector #products; should be id="products".
+    Error 6 (shop.css, Line 2): Font name misspelled as 'Robotto'; should be 'Roboto'.
+    Error 7 (shop.css, Line 4): background-repeat: no repeat; is missing a hyphen; should be no-repeat.
+    Error 8 (shop.css, Line 5): Property misspelled as bacground-position; should be background-position.
+    Error 9 (shop.css, Line 18): li a had display: inline; which breaks padding; should be display: block;.
+    Error 10 (shop.css, Line 23): Pseudo-class selector li:a:hover is invalid; should be li a:hover.
+    Error 11 (shop.css, Line 27): border-collapse: collapsed; is invalid; should be collapse.
+    Error 12 (shop.css, Line 34): tr:nth-child(2) only styles row 2; should be tr:nth-child(even) for alternating rows.
+    Error 13 (shop.css, Line 37): tr:hovered is invalid; should be tr:hover.
+    Error 14 (shop.css, Line 45): Missing semicolon after background-color: #f1f1f1.
+  -->
+
+  <!-- Part 2: Header with background image -->
+  <header>
+    <div class="header-overlay">
+      <h1>Campus Bookstore</h1>
+      <p>Textbooks, stationery and more for every student.</p>
+    </div>
+  </header>
+
+  <!-- Part 2: Navigation bar with .active class -->
+  <nav>
+    <ul>
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Part 2: Main content area -->
+  <main>
+    <section id="books">
+      <p class="intro">
+        Welcome to the Campus Bookstore. Browse our selection of affordable textbooks,
+        daily stationery, and useful study gadgets right on campus.
+      </p>
+
+      <table id="products">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Category</th>
+            <th>Price (RM)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Web Design Basics</td>
+            <td>Textbook</td>
+            <td class="price">45.00</td>
+          </tr>
+          <tr>
+            <td>A4 Notebook</td>
+            <td>Stationery</td>
+            <td class="price">6.50</td>
+          </tr>
+          <tr>
+            <td>USB Drive 32GB</td>
+            <td>Gadget</td>
+            <td class="price">25.00</td>
+          </tr>
+          <tr>
+            <td>Highlighter Set</td>
+            <td>Stationery</td>
+            <td class="price">9.90</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>&copy; 2026 Campus Bookstore</p>
+  </footer>
+
+</body>
+</html>
