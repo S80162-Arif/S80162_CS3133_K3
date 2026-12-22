@@ -1,0 +1,120 @@
+/* 1. Theme variables: override Bootstrap defaults */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+  --brand-dark: #1E1B4B;
+  --brand-accent: #FBBF24;
+}
+
+/* 2. Typography: second Google Font for headings */
+h1, h2, h3, .navbar-brand {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* 3. Offset so the sticky navbar does not cover sections */
+header, section {
+  scroll-margin-top: 56px;
+}
+
+/* 4. Navigation bar and active link */
+.site-nav {
+  background-color: var(--bs-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.site-nav .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* 5. Branded buttons (Bootstrap buttons use their own variables) */
+.btn-primary {
+  --bs-btn-color: #1E1B4B;
+  --bs-btn-bg: #FBBF24;
+  --bs-btn-border-color: #FBBF24;
+  --bs-btn-hover-color: #1E1B4B;
+  --bs-btn-hover-bg: #F59E0B;
+  --bs-btn-hover-border-color: #F59E0B;
+  --bs-btn-active-color: #1E1B4B;
+  --bs-btn-active-bg: #F59E0B;
+  --bs-btn-active-border-color: #F59E0B;
+  --bs-btn-focus-shadow-rgb: 251, 191, 36;
+  font-weight: 600;
+}
+
+/* 6. Header with cover background and white text */
+.hero {
+  padding: 3rem 0;
+  color: #fff;
+  background-image: linear-gradient(135deg, #1E1B4B, #6D28D9);
+  background-size: cover;
+}
+
+/* 7. Section headings and contact background */
+.section-title {
+  display: inline-block;
+  color: var(--brand-dark);
+  border-bottom: 3px solid var(--brand-accent);
+  padding-bottom: 6px;
+}
+
+#products .section-title {
+  display: table;
+}
+
+.contact {
+  background-color: #F5F3FF;
+}
+
+/* 8. Product cards: picture area, price and hover lift */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+  height: 160px;
+  background-size: cover;
+}
+
+.img-mouse {
+  background-image: linear-gradient(135deg, #C4B5FD, #6D28D9);
+}
+
+.img-hub {
+  background-image: linear-gradient(135deg, #FBBF24, #6D28D9);
+}
+
+.img-stand {
+  background-image: linear-gradient(135deg, #A5B4FC, #1E1B4B);
+}
+
+.price {
+  color: var(--bs-primary);
+  font-weight: 600;
+}
+
+/* 9. Footer */
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}

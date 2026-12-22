@@ -1,0 +1,145 @@
+:root {
+  --brand: #0e7490;
+  --brand-dark: #0b3c49;
+  --brand-sand: #fdf6e7;
+  --brand-accent: #f2b544;
+
+  --bs-primary: #0e7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333b;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .section-heading, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Navbar & Brand */
+.resort-navbar {
+  background-color: var(--brand-dark);
+}
+
+.resort-navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+.brand-logo {
+  flex-shrink: 0;
+}
+
+/* Custom Branded Button & Badge */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #e0a22e;
+  border-color: #e0a22e;
+  color: var(--brand-dark);
+}
+
+.badge-accent {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+/* Hero Carousel */
+.hero-slide {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, rgba(11, 60, 73, 0.88), rgba(14, 116, 144, 0.72));
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, rgba(14, 116, 144, 0.88), rgba(34, 51, 59, 0.82));
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, rgba(11, 60, 73, 0.9), rgba(242, 181, 68, 0.42));
+}
+
+.hero-content {
+  padding: 5.5rem 1rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Section Headings */
+.section-heading {
+  color: var(--brand-dark);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.45rem;
+}
+
+.section-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-accent);
+}
+
+.section-heading-center::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Sand Section & Room Cards */
+.resort-sand-bg {
+  background-color: var(--brand-sand);
+}
+
+.room-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+}
+
+.room-card-featured {
+  border: 2px solid var(--brand);
+}
+
+.room-thumb {
+  height: 175px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-thumb-garden {
+  background-image: linear-gradient(120deg, #9ad1d4, #0e7490);
+}
+
+.room-thumb-sea {
+  background-image: linear-gradient(120deg, #f2b544, #0e7490);
+}
+
+.room-thumb-chalet {
+  background-image: linear-gradient(120deg, #b8d8e3, #0b3c49);
+}
+
+.faq-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Footer */
+.resort-footer {
+  background-color: var(--brand-dark);
+}
