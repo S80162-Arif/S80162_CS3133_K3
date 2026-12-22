@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Course Feedback</title>
+  <style>
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 6px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CSF3133 Course Feedback</h1>
+  </header>
+  <nav>
+    <a href="#results">Results</a> |
+    <a href="#form">Feedback Form</a> |
+    <a href="#comments">Student Comments</a>
+  </nav>
+
+  <section id="results">
+    <h2>Feedback Summary</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Week</th>
+          <th>Topic</th>
+          <th>Rating</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Introduction to HTML</td>
+          <td>4.5</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Tables and Forms</td>
+          <td>4.2</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Semantic HTML</td>
+          <td>4.0</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td rowspan="2">Mini Project</td>
+          <td>4.6</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>4.7</td>
+        </tr>
+        <tr>
+          <td colspan="2">Average Rating</td>
+          <td>4.4</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="form">
+    <h2>Give Your Feedback</h2>
+    <form action="submit_feedback.php" method="post">
+      <p>
+        <label for="fullname">Name:</label>
+        <input type="text" id="fullname" name="name">
+      </p>
+
+      <p>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+      </p>
+
+      <fieldset>
+        <legend>Overall rating</legend>
+        <input type="radio" id="good" name="rating" value="good">
+        <label for="good">Good</label><br>
+
+        <input type="radio" id="average" name="rating" value="average">
+        <label for="average">Average</label><br>
+
+        <input type="radio" id="poor" name="rating" value="poor">
+        <label for="poor">Poor</label>
+      </fieldset>
+
+      <p>
+        <input type="checkbox" id="lab" name="lab" value="yes">
+        <label for="lab">I attended all labs</label>
+      </p>
+
+      <fieldset>
+        <legend>Topics I want more practice on</legend>
+        <input type="checkbox" id="practice-tables" name="practice_topics" value="tables">
+        <label for="practice-tables">HTML Tables (colspan &amp; rowspan)</label><br>
+
+        <input type="checkbox" id="practice-forms" name="practice_topics" value="forms">
+        <label for="practice-forms">HTML Forms &amp; Labels</label><br>
+
+        <input type="checkbox" id="practice-semantic" name="practice_topics" value="semantic">
+        <label for="practice-semantic">Semantic HTML &amp; Accessibility</label>
+      </fieldset>
+
+      <p>
+        <label for="section-group">Section/Group:</label>
+        <select id="section-group" name="section_group">
+          <option value="Group A">Group A</option>
+          <option value="Group B">Group B</option>
+          <option value="Group C">Group C</option>
+        </select>
+      </p>
+
+      <p>
+        <input type="submit" value="Submit">
+      </p>
+    </form>
+  </section>
+
+  <section id="comments">
+    <h2>Student Comments</h2>
+    <article>
+      <h3>Farah Waheeda</h3>
+      <p>
+        The practical examples of colspan and rowspan really helped me to grasp how to structure complex schedules.
+      </p>
+    </article>
+    <article>
+      <h3>Daniel Ashraf</h3>
+      <p>
+        Running our HTML through the W3C Validator helped me spot unclosed tags and mismatched label attributes early.
+      </p>
+    </article>
+  </section>
+
+  <footer>
+    <p>Copyright &copy; 2026 CSF3133</p>
+  </footer>
+</body>
+</html>

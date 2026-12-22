@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>UMT CodeSprint 2026 - Faculty Programming Workshop</title>
+  <style>
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 6px 10px;
+    }
+    .center-cell {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>UMT CodeSprint 2026</h1>
+    <p>Learn, Code and Create Your Future &amp; Problem-Solving Bootcamp</p>
+    <nav>
+      <a href="#about">About the Event</a> |
+      <a href="#schedule">Event Schedule</a> |
+      <a href="#register">Registration</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About the Event</h2>
+    <p>
+      UMT CodeSprint is a coding retreat organized by the Faculty of Computer Science and Mathematics
+      at UMT on 12 March 2026 that gathers students in groups
+      to boost algorithmic thinking, clean coding and collaborative debugging.
+    </p>
+
+    <article>
+      <h3>Problem-Solving Clinic</h3>
+      <p>
+        Dr. Ahmad leads this session, which introduces you to various data structures, their time complexity characteristics 
+        and how to approach the implementation of such problems that are commonly seen in competitions.
+      </p>
+    </article>
+
+    <article>
+      <h3>Code Review</h3>
+      <p>
+        Students will assume pairs and put solutions into operation within time bounds 
+        while receiving constructive input on readability and edge-cases based on their solutions, facilitated by Encik Azmeer.
+      </p>
+    </article>
+  </section>
+
+  <section id="schedule">
+    <h2>Event Schedule</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Activity</th>
+          <th>Venue</th>
+          <th>Person in Charge</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>08:00 AM - 09:00 AM</td>
+          <td>Register &amp; Briefing</td>
+          <td rowspan="2">BYOD 1</td>
+          <td>Luqman Hakim</td>
+        </tr>
+        <tr>
+          <td>09:00 AM - 10:30 AM</td>
+          <td>Problem-Solving Foundations</td>
+          <td>Dr.Ahmad</td>
+        </tr>
+        <tr>
+          <td>10:30 AM - 10:45 AM</td>
+          <td>Morning Refreshment Break</td>
+          <td>FSKM Foyer</td>
+          <td>Committee Logistics</td>
+        </tr>
+        <tr>
+          <td>10:45 AM - 12:30 PM</td>
+          <td>Hands-On Algorithms Workshop</td>
+          <td>BYOD 1</td>
+          <td>Dr. Ahmad</td>
+        </tr>
+        <tr>
+          <td>12:30 PM - 02:00 PM</td>
+          <td colspan="3" class="center-cell">Lunch Break &amp; Prayer Time</td>
+        </tr>
+        <tr>
+          <td>02:00 PM - 04:30 PM</td>
+          <td>Team Coding Sprint &amp; Debugging Challenge</td>
+          <td>BYOD 1</td>
+          <td>Encik Azmeer</td>
+        </tr>
+        <tr>
+          <td>04:30 PM - 05:30 PM</td>
+          <td>Closing &amp; Prize Presentation</td>
+          <td>UMTCC</td>
+          <td>Luqman Hakim</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="register">
+    <h2>Registration</h2>
+    <form action="register.html" method="post">
+      <p>
+        <label for="full-name">Full Name:</label><br>
+        <input type="text" id="full-name" name="full_name" required>
+      </p>
+
+      <p>
+        <label for="matric-no">Matric Number:</label><br>
+        <input type="text" id="matric-no" name="matric_number" required>
+      </p>
+
+      <p>
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <fieldset>
+        <legend>Year of Study</legend>
+        <input type="radio" id="year-1" name="year_of_study" value="Year 1" required>
+        <label for="year-1">Year 1</label><br>
+
+        <input type="radio" id="year-2" name="year_of_study" value="Year 2">
+        <label for="year-2">Year 2</label><br>
+
+        <input type="radio" id="year-3" name="year_of_study" value="Year 3">
+        <label for="year-3">Year 3</label><br>
+
+        <input type="radio" id="year-4" name="year_of_study" value="Year 4">
+        <label for="year-4">Year 4</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Sessions You Want to Join</legend>
+        <input type="checkbox" id="session-keynote" name="sessions" value="Keynote">
+        <label for="session-keynote">Problem-Solving Foundations</label><br>
+
+        <input type="checkbox" id="session-algorithms" name="sessions" value="Algorithms Workshop">
+        <label for="session-algorithms">Hands-On Algorithms Workshop</label><br>
+
+        <input type="checkbox" id="session-sprint" name="sessions" value="Team Coding Sprint">
+        <label for="session-sprint">Team Coding Sprint &amp; Debugging Challenge</label><br>
+
+        <input type="checkbox" id="session-showcase" name="sessions" value="Closing Showcase">
+        <label for="session-showcase">Closing &amp; Prize Presentaton</label>
+      </fieldset>
+
+      <p>
+        <label for="programme">Programme / Faculty:</label><br>
+        <select id="programme" name="programme">
+          <option value="BSc Software Engineering">BSc. (Hons.) Software Engineering</option>
+          <option value="BSc Computer Science">BSc. (Hons.) Computer Science</option>
+          <option value="BSc Mobile Computing">BSc. (Hons.) Mobile Computing</option>
+          <option value="BSc Knowledge Technology">BSc. (Hons.) Knowledge Technology</option>
+          <option value="Other Faculty">Other UMT Faculty</option>
+        </select>
+      </p>
+
+      <p>
+        <input type="submit" value="Register Now">
+      </p>
+    </form>
+  </section>
+
+  <footer>
+    <p>Organised by Faculty of Computer Science and Mathematics Copyright &copy; 2026 UMT CodeSprint Committee.</p>
+  </footer>
+
+</body>
+</html>
