@@ -1,0 +1,173 @@
+
+/* GENERAL PAGE STYLING */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F8FB;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    background-color: hsl(197, 49%, 36%);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* NAVIGATION BAR */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: hwb(201 69% 20%);
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+}
+
+nav a:hover {
+    background-color: #D4AC0D;
+    color: hsl(0, 11%, 95%);
+}
+
+/* LINK STATES */
+a:link {
+    color: #1A5276;
+}
+
+a:visited {
+    color: #7D3C98;
+}
+
+a:hover {
+    color: #E67E22;
+}
+
+a:active {
+    color: #C0392B;
+}
+
+/* SECTION */
+section {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #CCCCCC;
+}
+
+/* HEADING */
+h2 {
+    text-decoration: underline;
+    color: #21618C;
+}
+
+/* DESTINATION CARDS */
+.card {
+    background-color: #EBF5FB;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #AED6F1;
+}
+
+/* OLD PRICE */
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* PROMOTION PRICE */
+.price {
+    color: #0d510d;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* CENTER TEXT */
+.center {
+    text-align: center;
+}
+
+/* VIDEO */
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* VIDEO CAPTION */
+.caption {
+    text-align: center;
+    font-style: italic;
+    color: #555555;
+}
+
+/* TRIP FORM */
+.trip-form {
+    background-color: #D6EAF8;
+    padding: 20px;
+    border: 2px solid #2471A3;
+    width: 80%;
+    margin: auto;
+}
+
+.trip-form input[type="text"],
+.trip-form input[type="email"] {
+    padding: 8px;
+    width: 90%;
+}
+
+/* SUBMIT BUTTON */
+input[type="submit"] {
+    background-color: #eef1f3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: hsl(204, 17%, 94%);
+}
+
+/* FOOTER */
+footer {
+    background-color: #1c5578;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: rgb(238, 230, 230);
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+    nav li {
+        display: block;
+    }
+
+    .trip-form {
+        width: 90%;
+    }
+
+    section {
+        width: 90%;
+    }
+}

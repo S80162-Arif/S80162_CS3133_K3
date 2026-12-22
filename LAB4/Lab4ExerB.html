@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <!-- Viewport for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>e-Café Campus</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="cafe.css">
+
+    <!-- Internal CSS -->
+    <style>
+        /* Heading decoration */
+        h1 {
+            text-decoration: overline;
+            text-align: center;
+        }
+
+        /* Header tagline */
+        header p {
+            text-align: center;
+        }
+
+        /* Introduction paragraph */
+        #intro {
+            font-size: 18px;
+            background-color: #FDEBD0;
+            padding: 15px;
+        }
+
+        /* Highlight prices */
+        .highlight {
+            font-weight: bold;
+            color: #C0392B;
+        }
+
+        /* General paragraph styling */
+        p {
+            color: #333333;
+            text-align: justify;
+        }
+
+        /* Section styling */
+        section {
+            width: 90%;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        /* Menu heading */
+        h2 {
+            text-decoration: underline;
+            color: #101010;
+        }
+
+        /* Old price */
+        .old-price {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        /* Responsive video */
+        video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Feedback form */
+        .feedback-form {
+            background-color: #FDEBD0;
+            padding: 20px;
+            border: 2px solid #D35400;
+            width: 80%;
+            margin: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #aeafb0;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            text-align: center;
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <h1>e-Café Campus</h1>
+        <p>"Richly Roasted Coffee and Homemade Comforts!"</p>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- MENU SECTION -->
+    <section id="menu">
+        <h2>Today's Menu</h2>
+
+        <p id="intro">
+            Freshly brewed coffee and local delights
+            every day. Visit e-Café Campus and enjoy
+            our special promotions!
+        </p>
+
+        <!-- MENU ITEM 1 -->
+        <article class="item">
+            <h3>Kopi Tarik</h3>
+            <p>
+                Old Price:
+                <span class="old-price">RM 4.50</span>
+                <br>
+                New Price:
+                <span class="highlight">RM 3.50</span>
+            </p>
+        </article>
+
+        <!-- MENU ITEM 2 -->
+        <article class="item">
+            <h3>Nasi Lemak</h3>
+            <p>
+                Old Price:
+                <span class="old-price">RM 6.50</span>
+                <br>
+                New Price:
+                <span class="highlight">RM 5.00</span>
+            </p>
+        </article>
+
+        <!-- MENU ITEM 3 -->
+        <article class="item">
+            <h3>Chocolate Cake</h3>
+            <p>
+                Old Price:
+                <span class="old-price">RM 8.00</span>
+                <br>
+                New Price:
+                <span class="highlight">RM 6.00</span>
+            </p>
+        </article>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section id="video">
+        <h2>Watch Our Story</h2>
+
+        <figure>
+            <video controls width="400" height="300">
+                <source src="cafe.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <figcaption>
+                "Your afternoon pause, Richly Roasted Coffee and Homemade Comforts! ✨"
+            </figcaption>
+        </figure>
+    </section>
+
+    <!-- FEEDBACK SECTION -->
+    <section id="feedback">
+        <h2>Customer Feedback Form</h2>
+
+        <form class="feedback-form" action="#" method="post">
+            <!-- CUSTOMER NAME -->
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            <br><br>
+
+            <!-- CUSTOMER EMAIL -->
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <!-- VISIT TYPE -->
+            <p>Visit Type:</p>
+            <input type="radio" id="dinein" name="visit" value="Dine-in">
+            <label for="dinein">Dine-in</label>
+
+            <input type="radio" id="takeaway" name="visit" value="Take-away">
+            <label for="takeaway">Take-away</label>
+            <br><br>
+
+            <!-- FAVOURITE ITEMS -->
+            <p>Favourite Items:</p>
+            <input type="checkbox" id="coffee" name="favourite" value="Coffee">
+            <label for="coffee">Coffee</label>
+            <br>
+
+            <input type="checkbox" id="nasilemak" name="favourite" value="Nasi Lemak">
+            <label for="nasilemak">Nasi Lemak</label>
+            <br>
+
+            <input type="checkbox" id="cake" name="favourite" value="Chocolate Cake">
+            <label for="cake">Chocolate Cake</label>
+            <br><br>
+
+            <!-- SUBMIT BUTTON -->
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer id="contact">
+        <p>&copy; 2026 e-Café Campus</p>
+
+        <!-- CONTACT EMAIL -->
+        <address>
+            Contact us:
+            <a href="mailto:Holla@ecafecampus.com">Holla@ecafecampus.com</a>
+        </address>
+    </footer>
+
+</body>
+</html>

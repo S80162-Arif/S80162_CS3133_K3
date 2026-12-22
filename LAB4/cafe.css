@@ -1,0 +1,121 @@
+
+/* GENERAL PAGE STYLING */
+body {
+    font-family: Arial, sans-serif;
+    background-color:  #bec1c2;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+}
+
+/* HEADER */
+header {
+    background-color: #bda784;
+    color: rgb(25, 25, 25);
+    text-align: center;
+    padding: 25px;
+}
+
+/* NAVIGATION BAR */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #aeafb0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: block;
+    padding: 15px 20px;
+    background-color: #aeafb0;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+}
+
+/* NAVIGATION HOVER */
+nav a:hover {
+    background-color: #F39C12;
+    color: black;
+}
+
+/* LINK STATES */
+a:link {
+    color: #0d0d0e;
+}
+
+a:visited {
+    color: #7D3C98;
+}
+
+a:hover {
+    color: #E67E22;
+}
+
+a:active {
+    color: #C0392B;
+}
+
+/* MENU ITEMS */
+.item {
+    background-color: #FDEBD0;
+    border: 1px solid #E5B17A;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+/* FEEDBACK FORM */
+.feedback-form input[type="text"],
+.feedback-form input[type="email"] {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #CCCCCC;
+}
+
+/* SUBMIT BUTTON */
+input[type="submit"] {
+    background-color: #2471A3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #154360;
+}
+
+/* VIDEO CAPTION */
+figcaption {
+    text-align: center;
+    font-style: italic;
+    color: #101010;
+}
+
+/* FOOTER LINKS */
+footer a {
+    color: white;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    nav li {
+        display: block;
+    }
+
+    .feedback-form {
+        width: 90%;
+    }
+
+    section {
+        width: 90%;
+    }
+
+}

@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Terengganu</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        header h1 {
+            letter-spacing: 2px;
+        }
+
+        .seats {<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Terengganu</title>
+
+  <!-- External CSS: most of the styles are in style.css -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS: rules that apply to this page only -->
+  <style>
+    /* Internal rule 1: spacing for the hero heading */
+    header h1 {
+      letter-spacing: 2px;
+    }
+
+    /* Internal rule 2: highlight the seat counter text */
+    .seats {
+      font-weight: bold;
+      color: #0B6E6E;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER: page title and tagline -->
+  <header>
+    <h1>Visit Terengganu</h1>
+    <p class="center">Sea, songket and street food on Malaysia's east coast</p>
+  </header>
+
+  <!-- NAV: navigation bar built with an unordered list -->
+  <nav>
+    <ul>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#trip">Join a Trip</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECTION 1: Destinations (three articles) -->
+  <section id="destinations">
+    <h2>Destinations</h2>
+
+    <article class="card">
+      <h3>Pulau Perhentian</h3>
+      <p>Clear water, white sand and some of the best snorkelling in Malaysia.</p>
+      <p>
+        <span class="old-price">RM 299</span>
+        <span class="price">RM 199</span>
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Pasar Payang, Kuala Terengganu</h3>
+      <p>Browse batik and songket, then try keropok lekor and nasi dagang.</p>
+      <p>
+        <span class="old-price">RM 120</span>
+        <span class="price">RM 80</span>
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Taman Negara Kenyir</h3>
+      <p>Cruise Southeast Asia's largest man-made lake and visit its waterfalls.</p>
+      <p>
+        <span class="old-price">RM 250</span>
+        <span class="price">RM 175</span>
+      </p>
+    </article>
+
+    <!-- Seat availability shown with the meter element -->
+    <p class="seats center">
+      <label for="seats">Trip seats filled:</label>
+      <meter id="seats" min="0" max="40" value="28">28 of 40</meter>
+      28 / 40
+    </p>
+  </section>
+
+  <!-- SECTION 2: Promotional video with caption -->
+  <section id="video">
+    <h2>Watch and Explore</h2>
+    <figure>
+      <video width="640" height="360" controls>
+        <source src="terengganu.mp4" type="video/mp4">
+        <!-- Fallback text for browsers that do not support video -->
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>Terengganu in four minute.</figcaption>
+    </figure>
+  </section>
+
+  <!-- SECTION 3: Trip interest form -->
+  <section id="trip">
+    <h2>Tell Us What You Like</h2>
+    <form class="trip-form" action="#" method="post">
+
+      <!-- Name and e-mail -->
+      <p>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+      </p>
+      <p>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <!-- Traveller type: radio buttons -->
+      <fieldset>
+        <legend>Traveller type</legend>
+        <label><input type="radio" name="traveller" value="student" checked> Student</label>
+        <label><input type="radio" name="traveller" value="staff"> Staff</label>
+        <label><input type="radio" name="traveller" value="public"> Public</label>
+      </fieldset>
+
+      <!-- Interests: checkboxes -->
+      <fieldset>
+        <legend>Interests</legend>
+        <label><input type="checkbox" name="interest" value="islands"> Islands</label>
+        <label><input type="checkbox" name="interest" value="food"> Food</label>
+        <label><input type="checkbox" name="interest" value="culture"> Culture</label>
+        <label><input type="checkbox" name="interest" value="nature"> Nature</label>
+      </fieldset>
+
+      <p><button type="submit">Send my interest</button></p>
+    </form>
+  </section>
+
+   <footer>
+        <p>&copy; 2026 Visit Terengganu Tourism Office</p>
+
+        <address>
+            Contact us:
+            <a href="mailto:visit@terengganu.com">
+                visit@terengganu.com
+            </a>
+        </address>
+    </footer>
+
+</body>
+</html>
+
+
+
+
