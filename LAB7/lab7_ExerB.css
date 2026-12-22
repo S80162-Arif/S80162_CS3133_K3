@@ -1,0 +1,261 @@
+/* Global layout & smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #111827;
+}
+
+/* Fixed vertical side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100vh;
+  background-color: #0f172a;
+  padding-top: 28px;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.sidenav a {
+  display: block;
+  padding: 14px 22px;
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.25s ease, color 0.25s ease, padding-left 0.25s ease;
+}
+
+.sidenav a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding-left: 28px;
+}
+
+/* Offset content so sidenav never covers it */
+.main-content {
+  margin-left: 200px;
+  padding-bottom: 56px;
+}
+
+/* Full-width banner with semi-transparent overlay */
+.hero-banner {
+  position: relative;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(15, 23, 42, 0.72);
+  color: #ffffff;
+  padding: 24px 36px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 80%;
+}
+
+.hero-overlay h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+}
+
+.hero-overlay p {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+/* Sections */
+.section {
+  max-width: 860px;
+  margin: 36px auto;
+  padding: 0 24px;
+}
+
+/* Coach profile card */
+.profile-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+  max-width: 420px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.profile-avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #2563eb;
+}
+
+.role {
+  color: #2563eb;
+  font-weight: 600;
+  margin: 4px 0 12px;
+}
+
+.bio {
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 16px 0 20px;
+}
+
+.social-links a {
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid #93c5fd;
+  padding-bottom: 2px;
+}
+
+.social-links a:hover {
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+/* Progress bar */
+.progress-wrapper {
+  margin-bottom: 16px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 28px;
+  background-color: #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-weight: bold;
+  line-height: 28px;
+  text-align: center;
+  transition: width 0.25s ease;
+}
+
+.status-text {
+  margin: 8px 0 0;
+  font-weight: 600;
+  color: #15803d;
+  min-height: 1.2em;
+}
+
+/* Form on background image */
+.form-bg {
+  background: url("gym-bg.jpg") center / cover no-repeat;
+  border-radius: 12px;
+  padding: 36px;
+}
+
+.signup-form {
+  background-color: rgba(15, 23, 42, 0.85);
+  color: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.feedback {
+  margin-top: 12px;
+  font-weight: 600;
+  min-height: 1.2em;
+}
+
+/* Responsive layout for screens narrower than 768px */
+@media (max-width: 767px) {
+  .sidenav {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .hero-banner img {
+    height: 260px;
+  }
+
+  .hero-overlay {
+    padding: 16px 20px;
+    width: 88%;
+  }
+
+  .hero-overlay h1 {
+    font-size: 1.5rem;
+  }
+
+  .form-bg {
+    padding: 16px;
+  }
+
+  .signup-form {
+    padding: 20px;
+  }
+}

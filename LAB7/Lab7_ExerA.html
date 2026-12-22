@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+  <!--
+    Error 1 (Line 9): .banner used position: static instead of position: relative, so .banner-text could not anchor to the banner.
+    Error 2 (Line 11-12): .banner-text declarations were interleaved/broken (color and background-color split across lines) and background-color was opaque rgb(0, 0, 0) instead of semi-transparent rgba.
+    Error 3 (Line 25-27): Slideshow divs used class="slide" in HTML, while JS queried getElementsByClassName("slides").
+    Error 4 (Line 40): slideIndex was initialized to 0 with OCR/typo artifact; 1-based indexing requires careful bounds handling.
+    Error 5 (Line 45): slides[slideIndex].style.display = "block" used 1-based slideIndex instead of slideIndex - 1 (off-by-one error).
+    Error 6 (Line 46): setTimeout(showSlides(), 3000) invoked showSlides immediately instead of passing a function reference, causing infinite recursion.
+    Error 7 (Line 48): Missing semicolon after let progress = 0.
+    Error 8 (Line 49): getElementById("Join") had wrong case; button id is "join".
+    Error 9 (Line 50): Malformed condition if (progress <= 100 { missing closing parenthesis.
+    Error 10 (Line 52): bar.style.width = progress missed "%" unit.
+    Error 11 (Line 58): querySelector("collapsible") missed the leading dot for class selector (.collapsible).
+    Error 12 (Line 61): if (panel.style.display = "block") used assignment (=) instead of strict equality (===).
+    Error 13 (Line 58-66): Event listener / block braces were misordered and duplicated in the original snippet.
+  -->
+
+  <!-- Fixed vertical side navigation -->
+  <nav class="sidenav" aria-label="Page navigation">
+    <a href="#top">Banner</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#registration">Registration</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <!-- Main page content shifted right to avoid overlapping sidenav -->
+  <main class="main-content" id="top">
+    <!-- Banner section with semi-transparent overlay text -->
+    <header class="banner">
+      <img src="banner.jpg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <!-- Automatic slideshow section -->
+    <section id="gallery" class="section">
+      <h2>Event Highlights</h2>
+      <div class="slide"><img src="photo1.jpeg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.jpeg" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpeg" alt="Recycling booth"></div>
+    </section>
+
+    <!-- Volunteer registration progress bar and controls -->
+    <section id="registration" class="section">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="status-message" aria-live="polite"></p>
+      <div class="button-group">
+        <button type="button" id="join">Join as Volunteer</button>
+        <button type="button" id="reset">Reset</button>
+      </div>
+    </section>
+
+    <!-- Independent collapsible FAQ section -->
+    <section id="faq" class="section">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible" aria-expanded="false">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible" aria-expanded="false">Do I need to bring my own tools?</button>
+      <div class="content"><p>No, gloves, trash bags, and planting tools will be provided at check-in.</p></div>
+
+      <button type="button" class="collapsible" aria-expanded="false">Will e-certificates be provided?</button>
+      <div class="content"><p>Yes, registered volunteers who complete the session receive an e-certificate.</p></div>
+    </section>
+  </main>
+
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>

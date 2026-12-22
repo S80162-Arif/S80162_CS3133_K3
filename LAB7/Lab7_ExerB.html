@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Fixed vertical side navigation -->
+  <nav class="sidenav" aria-label="KampusFit sections">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main content shifted right so sidenav never overlaps -->
+  <main class="main-content">
+    <!-- Full-width banner with semi-transparent overlay -->
+    <header class="hero-banner">
+      <img src="kampusfit-banner.jpeg" alt="Students training together at KampusFit">
+      <div class="hero-overlay">
+        <h1>KampusFit</h1>
+        <p>Stronger together on campus — train, move and thrive.</p>
+      </div>
+    </header>
+
+    <!-- About section -->
+    <section id="about" class="section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is a student-led fitness community open to all skill levels. We host
+        morning circuits, strength foundations, mobility sessions, and weekend runs.
+      </p>
+    </section>
+
+    <!-- Coach profile card section -->
+    <section id="coach" class="section">
+      <h2>Meet Your Coach</h2>
+      <article class="profile-card">
+        <img src="coach.jpeg" alt="Azmeer Syafiq" class="profile-avatar">
+        <h3>Coach Azmeer Syafiq</h3>
+        <p class="role">Head Strength &amp; Conditioning Coach</p>
+        <p class="bio">
+          Certified campus fitness instructor focused on safe technique, endurance,
+          and sustainable habits for busy students.
+        </p>
+        <div class="social-links" role="group" aria-label="Social media links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <button type="button" id="contact-coach-btn" class="btn-primary">Contact</button>
+        <p id="contact-feedback" class="feedback" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <!-- Sign-up form placed over a background image -->
+    <section id="join" class="section">
+      <h2>Join KampusFit</h2>
+
+      <!-- Dynamic completion progress bar (25% per field) -->
+      <div class="progress-wrapper">
+        <div class="progress-container">
+          <div id="form-progress-bar" class="progress-bar">0%</div>
+        </div>
+        <p id="form-status" class="status-text" aria-live="polite"></p>
+      </div>
+
+      <div class="form-bg">
+        <form id="membership-form" class="signup-form" novalidate>
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="fullName" class="tracked-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" class="tracked-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="tracked-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="activity">Preferred Activity</label>
+            <select id="activity" name="activity" class="tracked-field" required>
+              <option value="">-- Select an activity --</option>
+              <option value="hiit">HIIT &amp; Conditioning</option>
+              <option value="strength">Strength Training</option>
+              <option value="running">Campus Run Club</option>
+              <option value="yoga">Mobility &amp; Yoga</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-primary">Submit Membership</button>
+          <p id="submit-message" class="feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
